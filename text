@@ -1,0 +1,14 @@
+Silence is the best answer of all stupid questions and
+Smile is the best reaction of all critical situations
+Understand
+
+
+ React.useEffect(() => {
+    AOS.init({
+      offset: 100,
+      duration: 800,
+      easing: "ease-in-sine",
+      delay: 100,
+    });
+    AOS.refresh();
+  }, []);
